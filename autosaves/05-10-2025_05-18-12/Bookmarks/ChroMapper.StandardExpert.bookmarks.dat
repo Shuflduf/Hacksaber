@@ -1,0 +1,13 @@
+{
+  "name" : "ChroMapper",
+  "characteristic" : "Standard",
+  "difficulty" : "Expert",
+  "color" : "00FFFF",
+  "bookmarks" : [
+    {
+      "beat" : 210,
+      "label" : "210",
+      "text" : "210"
+    }
+  ]
+}
