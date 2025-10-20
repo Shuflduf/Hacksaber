@@ -1,0 +1,18 @@
+{
+  "name" : "ChroMapper",
+  "characteristic" : "Standard",
+  "difficulty" : "Expert",
+  "color" : "00FFFF",
+  "bookmarks" : [
+    {
+      "beat" : 210,
+      "label" : "210",
+      "text" : "210"
+    },
+    {
+      "beat" : 226.75,
+      "label" : "empty1",
+      "text" : "empty1"
+    }
+  ]
+}

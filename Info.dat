@@ -36,7 +36,12 @@
       "noteJumpMovementSpeed" : 12,
       "noteJumpStartBeatOffset" : 0,
       "beatmapDataFilename" : "ExpertStandard.dat",
-      "lightshowDataFilename" : "Lightshow.dat"
+      "lightshowDataFilename" : "Lightshow.dat",
+      "customData" : {
+        "suggestions" : [
+          "Chroma"
+        ]
+      }
     }
   ],
   "customData" : {
