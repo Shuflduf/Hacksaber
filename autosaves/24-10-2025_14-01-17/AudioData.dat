@@ -1,14 +1,14 @@
 {
   "version" : "4.0.0",
   "songChecksum" : "",
-  "songSampleCount" : 14520647,
+  "songSampleCount" : 8804351,
   "songFrequency" : 48000,
   "bpmData" : [
     {
       "si" : 0,
-      "ei" : 14520647,
+      "ei" : 8804351,
       "sb" : 0,
-      "eb" : 806.702637
+      "eb" : 489.130615
     }
   ],
   "lufsData" : [

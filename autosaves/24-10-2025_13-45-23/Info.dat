@@ -1,23 +1,23 @@
 {
   "version" : "4.0.1",
   "song" : {
-    "title" : "You're Gonna Need A Bigger Ukulele",
+    "title" : "Lacrimosum",
     "subTitle" : "",
     "author" : "Chris Christodoulou"
   },
   "audio" : {
     "songFilename" : "song.ogg",
-    "songDuration" : 302.513,
+    "songDuration" : 183.424,
     "audioDataFilename" : "AudioData.dat",
-    "bpm" : 160,
+    "bpm" : 141,
     "lufs" : 0,
-    "previewStartTime" : 22,
+    "previewStartTime" : 59,
     "previewDuration" : 10
   },
   "songPreviewFilename" : "song.ogg",
   "coverImageFilename" : "cover.png",
   "environmentNames" : [
-    "DefaultEnvironment"
+    "OriginsEnvironment"
   ],
   "colorSchemes" : [
   ],
@@ -36,7 +36,18 @@
       "noteJumpMovementSpeed" : 12,
       "noteJumpStartBeatOffset" : 0,
       "beatmapDataFilename" : "ExpertStandard.dat",
-      "lightshowDataFilename" : "Lightshow.dat"
+      "lightshowDataFilename" : "Lightshow.dat",
+      "customData" : {
+        "_settings" : {
+          "_colors" : {
+          }
+        },
+        "suggestions" : [
+          "Chroma"
+        ],
+        "colorLeft" : {"r":1,"g":0,"b":0},
+        "colorRight" : {"r":0,"g":0.376,"b":1}
+      }
     }
   ],
   "customData" : {
